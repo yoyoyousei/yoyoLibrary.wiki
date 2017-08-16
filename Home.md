@@ -1,6 +1,7 @@
 Welcome to the yoyoLibrary wiki!
 
-Snippets are added to repository.
+My snippets are introduced in repository.
+
 This page introduces useful libraries published in maven repositories.
 
 ***
